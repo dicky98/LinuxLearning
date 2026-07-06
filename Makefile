@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -Wall -Wextra -pthread -O2
+CFLAGS = -Wall -Wextra -pthread -O0
 
 # Targets
 TARGETS = \
@@ -35,7 +35,7 @@ all: $(TARGETS)
 	$(CC) $(CFLAGS) $< -o $@
 
 03_parallelism/cpu_affinity_demo: 03_parallelism/cpu_affinity_demo.c
-	$(CC) $(CFLAGS) $< -o $@
+	$(CC) $(CFLAGS) $< -o $@ -lm
 
 04_io_multiplexing/epoll_demo: 04_io_multiplexing/epoll_demo.c
 	$(CC) $(CFLAGS) $< -o $@

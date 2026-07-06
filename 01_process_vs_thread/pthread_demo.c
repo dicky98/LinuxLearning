@@ -3,7 +3,7 @@
 #include <pthread.h>
 #include <unistd.h>
 
-#define ITERATIONS 100000
+#define ITERATIONS 10000000
 
 /* 共享的全局变量，用于测试多线程共享内存和竞态条件 */
 int g_counter = 0;

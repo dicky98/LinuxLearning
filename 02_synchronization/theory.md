@@ -184,7 +184,7 @@ graph TD
     StartA[线程 A] --> AddA["atomic_fetch_add(&g_counter, 1)"]
     StartB[线程 B] --> AddB["atomic_fetch_add(&g_counter, 1)"]
     
-    subgraph CPU 硬件层面 (Lock-free)
+    subgraph CPU_Hardware ["CPU 硬件层面 (Lock-free)"]
         AddA --> Hardware["LOCK 前缀指令保证<br>寄存器到内存的操作不可分割"]
         AddB --> Hardware
     end
